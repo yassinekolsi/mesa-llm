@@ -1,0 +1,6 @@
+Mesa-LLM minimal offline demo
+steps_executed: 5
+agents: 5
+llm_completion_calls: 50
+tracked_metric: decision counts per step (eat vs rest)
+notes: LLM responses mocked; no external API calls used.
